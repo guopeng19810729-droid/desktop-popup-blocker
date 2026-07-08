@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "name": "Sogou Input biz_center popup components",
+      "enabled": true,
+      "description": "Disable only SogouInput Components\\biz_center ad/popup executables. This does not touch the main input method executables.",
+      "roots": [
+        "D:\\Program Files (x86)\\SogouInput\\Components\\biz_center",
+        "%ProgramFiles(x86)%\\SogouInput\\Components\\biz_center",
+        "%ProgramFiles%\\SogouInput\\Components\\biz_center"
+      ],
+      "targets": [
+        "biz_helper.exe",
+        "biz_render.exe",
+        "biz_notify.exe",
+        "biz_aurfx.exe",
+        "ginkgo.exe"
+      ],
+      "processNames": [
+        "biz_helper.exe",
+        "biz_render.exe",
+        "biz_notify.exe",
+        "biz_aurfx.exe",
+        "ginkgo.exe"
+      ]
+    }
+  ]
+}
+

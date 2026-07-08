@@ -1,0 +1,17 @@
+# Local temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.old
+*~
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Runtime-disabled copies should not be committed
+*.disabled-by-codex
